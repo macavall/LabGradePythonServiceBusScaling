@@ -1,0 +1,7 @@
+local.settings.json
+.venv/
+.vscode/
+.funcignore
+.dockerignore
+.python_packages/
+Dockerfile*
